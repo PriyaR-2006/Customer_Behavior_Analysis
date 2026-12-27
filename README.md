@@ -1,4 +1,3 @@
-
 # Customer Shopping Behavior Analysis
 
 Analysis of 3,900 retail purchases using Python, PostgreSQL and Power BI, to understand how customers shop and where marketing and product strategy could improve.
@@ -61,7 +60,7 @@ Analysis of 3,900 retail purchases using Python, PostgreSQL and Power BI, to und
    ```bash
    git clone https://github.com/PriyaR-2006/Customer_Behavior_Analysis.git
    ```
-2. Follow the EDA PDF to clean the CSV and load it into a PostgreSQL table named `customer`.
+2. Create a PostgreSQL database named `customer_behavior`, set your own password in the notebook, then run it to clean the CSV and load the `customer` table.
 3. Run the queries in the `.sql` file.
 4. Open the `.pbix` file in Power BI Desktop.
 
