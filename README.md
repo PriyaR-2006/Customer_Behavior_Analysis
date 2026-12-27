@@ -50,7 +50,7 @@ Analysis of 3,900 retail purchases using Python, PostgreSQL and Power BI, to und
 |---|---|
 | `Business Problem  Document.pdf` | Problem statement and deliverables |
 | `customer_shopping_behavior.csv` | Raw dataset |
-| `customer_shopping_behaviour_EDA_analysis.pdf` | Python data preparation and EDA |
+| `customer_shopping_behaviour_EDA_analysis.ipynb` | Python data preparation and EDA |
 | `customer_shopping_behavior_sql_queries.sql` | SQL queries |
 | `customer_behavior_dashboard.pbix` | Power BI dashboard |
 | `Customer_Shopping_Behaviour_Report.pdf` | Project report |
